@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "declaration": true,
+    "outDir": "dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "paths": {
+      "@symphony-assistant/approvals": ["packages/approvals/src/index.ts"],
+      "@symphony-assistant/channels-base": ["packages/channels/base/src/index.ts"],
+      "@symphony-assistant/channels-whatsapp": ["packages/channels/whatsapp/src/index.ts"],
+      "@symphony-assistant/config": ["packages/config/src/index.ts"],
+      "@symphony-assistant/connectors-google-calendar": ["packages/connectors/google-calendar/src/index.ts"],
+      "@symphony-assistant/connectors-google-mail": ["packages/connectors/google-mail/src/index.ts"],
+      "@symphony-assistant/core": ["packages/core/src/index.ts"],
+      "@symphony-assistant/logging": ["packages/logging/src/index.ts"],
+      "@symphony-assistant/memory": ["packages/memory/src/index.ts"],
+      "@symphony-assistant/models": ["packages/models/src/index.ts"],
+      "@symphony-assistant/prompts": ["packages/prompts/src/index.ts"],
+      "@symphony-assistant/providers-anthropic": ["packages/providers/anthropic/src/index.ts"],
+      "@symphony-assistant/providers-openai": ["packages/providers/openai/src/index.ts"],
+      "@symphony-assistant/shared-types": ["packages/shared-types/src/index.ts"],
+      "@symphony-assistant/skills-builtins": ["packages/skills/builtins/src/index.ts"],
+      "@symphony-assistant/skills-runtime": ["packages/skills/runtime/src/index.ts"],
+      "@symphony-assistant/skills-sdk": ["packages/skills/sdk/src/index.ts"],
+      "@symphony-assistant/storage": ["packages/storage/src/index.ts"],
+      "@symphony-assistant/telemetry": ["packages/telemetry/src/index.ts"]
+    }
+  }
+}
